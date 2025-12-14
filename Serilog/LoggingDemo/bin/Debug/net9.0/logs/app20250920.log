@@ -1,0 +1,7 @@
+2025-09-20 09:46:36.853 +08:00 [INF] Application started at "2025-09-20T09:46:36.7572831+08:00"
+2025-09-20 09:46:37.022 +08:00 [WRN] This is a warning message
+2025-09-20 09:46:37.036 +08:00 [ERR] This is an error message
+2025-09-20 09:46:37.070 +08:00 [FTL] A critical exception occurred!
+System.InvalidOperationException: Simulated exception
+   at Program.Main(String[] args) in C:\Users\usgar\source\repos\Logging\Serilog\LoggingDemo\Program.cs:line 23
+2025-09-20 09:46:37.163 +08:00 [INF] Application finished at "2025-09-20T09:46:37.1635469+08:00"
